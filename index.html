@@ -11,6 +11,7 @@
 
   <header class="site-header" role="banner">
     <div class="wrapper">
+      <div class="brand-mark" aria-hidden="true">TUDUBLIN</div>
       <h1 class="logo"><a href="index.html">TU Dublin – Campus Life Companion</a></h1>
       <p class="subtitle">Grangegorman • Bolton St • Tallaght • Blanchardstown</p>
     </div>
@@ -42,18 +43,23 @@
             <form id="signup" aria-labelledby="form-heading">
               <h3 id="form-heading">Create your account</h3>
               <div class="form-group">
-                <input type="text" id="name" name="name" required autocomplete="name">
+                <label class="form-label" for="name">Name</label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="name">
               </div>
               <div class="form-group">
-                <input type="text" id="sid" name="sid" required autocomplete="username">
+                <label class="form-label" for="sid">Username</label>
+                <input type="text" id="sid" name="sid" required autocomplete="username" placeholder="username">
               </div>
               <div class="form-group">
-                <input type="email" id="email" name="email" required autocomplete="email">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="email">
               </div>
               <div class="form-group">
-                <input type="text" id="course" name="course">
+                <label class="form-label" for="course">Course</label>
+                <input type="text" id="course" name="course" placeholder="course">
               </div>
               <div class="form-group">
+                <label class="form-label" for="year">Year</label>
                 <select id="year" name="year">
                   <option value="">Select year</option>
                   <option value="1">Year 1</option>
@@ -119,11 +125,11 @@
         <aside class="sidebar" aria-labelledby="quicklinks-heading">
           <h3 id="quicklinks-heading">Quick links</h3>
           <ul>
-            <li>Your timetable</li>
-            <li>Events & societies</li>
-            <li>Profile & settings</li>
-            <li>Student support</li>
-            <li>Library</li>
+            <li><a href="timetable.html">Your timetable</a></li>
+            <li><a href="events.html">Events &amp; societies</a></li>
+            <li><a href="profile.html">Profile &amp; settings</a></li>
+            <li><a href="support.html">Student support</a></li>
+            <li><a href="library.html">Library</a></li>
           </ul>
         </aside>
       </div>
@@ -139,6 +145,7 @@
   <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent">
     <p>We use cookies to improve your experience. By continuing you agree to our <a href="#">cookie policy</a>.</p>
     <button type="button" data-cookie-accept>Accept</button>
+ <button type="button" data-cookie-Decline>Decline</button>
   </div>
 
   <script src="app.js"></script>
